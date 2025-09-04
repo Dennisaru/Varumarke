@@ -1,0 +1,105 @@
+/* Bakgrund */
+body {
+    background: linear-gradient(170deg, #8420ff, #d60aff); /* gradient bakgrund */
+    font-family: 'Arial', sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* innehåll */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.slogan {
+    font-size: 2.5em;
+    color: #ffffff; /* neon-rosa text */
+    text-shadow: 0 0 20px #ff77ff, 0 0 40px #77ffff50; /* neon-glöd */
+    margin-top: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 10em;
+}
+
+/* Logo */
+.logo img {
+    width: 300px;
+    max-width: 90%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 2px solid #ff77ff; 
+    box-shadow: 0 0 20px #ff77ff, 0 0 40px #77ffff50; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.styrkor {
+  list-style: none;          /* ta bort standardpunkter */
+  padding-left: 0;
+  margin: 2rem 0;            /* valfritt: avstånd ovanför/under listan */
+}
+
+.styrkor li {
+  display: flexbox;      /* inline-flex gör det som en rad, centrerad */
+  align-items: center;       /* vertikal centrering */
+  justify-content: flex-start;
+  gap: 0.5rem;               /* avstånd mellan emoji och text */
+  cursor: pointer;
+  font-size: 1.5em;
+  line-height: 1.2;
+}
+
+.styrkor li::before {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+/* Olika emojis per rad */
+.styrkor li.disciplin::before { content: "✅"; }
+.styrkor li.kreativ::before   { content: "🎨"; }
+.styrkor li.envis::before     { content: "💪"; }
+
+/* Hover-effekt */
+.styrkor li:hover::before {
+  transform: scale(1.4) rotate(-15deg);
+}
+
+.represent {
+    margin-top: 25em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 0cm;
+}
+
+/* paragraph */
+p {
+    color: #ffffff;
+    font-size: 2.2em;
+    margin-top: 10px;
+    text-shadow: 0 0 20px #ff77ff, 0 0 40px #ff77ff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.gamer, .cooking, .Humor {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 50px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.gamer img, .cooking img, .Humor img {
+    width: 600px;
+    max-width: 90%;
+    border-radius: 10px;
+    border: 2px solid #ff77ff; /* neon-rosa kant */
+    box-shadow: 0 0 20px #ff77ff, 0 0 40px #77ffff50; /* neon-glöd */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: block;
+}
+.gamer img:hover, .cooking img:hover, .Humor img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #ff77ff, 0 0 60px #77ffff70;
+}
